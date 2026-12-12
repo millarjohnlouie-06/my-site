@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me | John Louie Millar</title>
+  </head>
+  <body>
+    <header>
+      <h1>John Louie Millar</h1>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About me</h2>
+        <p>Hi, I'm John Louie Millar, a student in Web Systems and Technologies. This page is my Week 2 laboratory activity, where I'm learning to write semantic HTML5 that is organized by meaning and usable by everyone, including people who rely on a keyboard or a screen reader.</p>
+        <img src="layout-sketch.svg" width="320" height="200" alt="Wireframe of this page: header and navigation on top, a main area with About, Skills and Contact sections, then a footer.">
+      </section>
+
+      <section id="skills">
+        <h2>What I'm learning</h2>
+        <ul>
+          <li>Writing semantic HTML5</li>
+          <li>Building pages with VS Code and Live Server</li>
+          <li>Testing accessibility with Lighthouse and the W3C validator</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact me</h2>
+        <form>
+          <p>
+            <label for="name">Full name</label>
+            <input id="name" name="full-name" type="text" autocomplete="name" required>
+          </p>
+
+          <p>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </p>
+
+          <fieldset>
+            <legend>Preferred contact</legend>
+            <label for="contact-email"><input id="contact-email" type="radio" name="contact-method" value="email"> Email</label>
+            <label for="contact-phone"><input id="contact-phone" type="radio" name="contact-method" value="phone"> Phone</label>
+          </fieldset>
+
+          <p>
+            <button type="submit">Send</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 John Louie Millar</p>
+    </footer>
+  </body>
+</html>
